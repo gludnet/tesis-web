@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tesis Ingeniería Electrónica - Asesoría Experta</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .hero-gradient {
+            background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), 
+                        url('https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?auto=format&fit=crop&q=80&w=2070');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 font-sans text-slate-900">
+
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-bold text-blue-700 underline decoration-2">TesisElectrónica</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#servicios" class="hover:text-blue-600 transition">Servicios</a>
+                    <a href="#nosotros" class="hover:text-blue-600 transition">Nosotros</a>
+                    <a href="https://wa.me/51921457624" class="bg-blue-700 text-white px-5 py-2 rounded-full hover:bg-blue-800 transition">Contactar</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-gradient text-white py-24 px-4 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6">Expertos en Tesis de Ingeniería Electrónica</h1>
+            <p class="text-xl md:text-2xl mb-10 text-slate-200">Asesoría integral en Pregrado y Posgrado. Hardware, Software y Redacción Científica.</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="https://wa.me/51921457624" class="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-lg text-lg font-bold transition flex items-center justify-center">
+                    <i class="fab fa-whatsapp mr-2 text-2xl"></i> ¡Inicia tu consulta gratis!
+                </a>
+                <a href="#servicios" class="bg-white text-slate-900 px-8 py-4 rounded-lg text-lg font-bold hover:bg-slate-100 transition">Ver servicios</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="servicios" class="py-20 max-w-7xl mx-auto px-4">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 italic">Especialidades que dominamos</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-blue-600">
+                <div class="text-blue-600 text-4xl mb-4"><i class="fas fa-microchip"></i></div>
+                <h3 class="text-xl font-bold mb-3">Diseño de Hardware y PCB</h3>
+                <p class="text-slate-600">Prototipado con ESP32, Arduino, STM32 y diseño profesional en Altium o Proteus.</p>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-blue-600">
+                <div class="text-blue-600 text-4xl mb-4"><i class="fas fa-code"></i></div>
+                <h3 class="text-xl font-bold mb-3">Sistemas Embebidos e IA</h3>
+                <p class="text-slate-600">Integración de Machine Learning en Edge Computing y programación avanzada en C++ y Python.</p>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-blue-600">
+                <div class="text-blue-600 text-4xl mb-4"><i class="fas fa-file-contract"></i></div>
+                <h3 class="text-xl font-bold mb-3">Redacción APA 7</h3>
+                <p class="text-slate-600">Estructuración técnica de tesis, artículos científicos y reportes de Turnitin garantizados.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-blue-900 text-white py-16 px-4 text-center">
+        <h2 class="text-3xl font-bold mb-6">¿Nivel Posgrado o Maestría?</h2>
+        <p class="text-xl mb-8 max-w-2xl mx-auto italic text-blue-100">"Te apoyamos con el estado del arte, simulaciones complejas en Matlab/Simulink y metodología de investigación avanzada."</p>
+        <p class="text-2xl font-bold mb-4">Llámanos o escribe al:</p>
+        <a href="tel:921457624" class="text-4xl font-black text-yellow-400 hover:text-yellow-300 transition tracking-tighter">921 457 624</a>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-400 py-12 text-center">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="mb-4">Especialistas con Grado de Maestría y Amplia Experiencia en Investigación.</p>
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="#" class="hover:text-white"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="hover:text-white"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://wa.me/51921457624" class="hover:text-white"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p class="text-sm">&copy; 2026 Tesis Electrónica Perú. Puno - Arequipa - Azángaro.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
